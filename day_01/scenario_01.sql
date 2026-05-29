@@ -18,7 +18,7 @@ SELECT * FROM leaderboard;
 SELECT username,score  from leaderboard;
 --Qn 3 Select all players and their games
 SELECT username,game from leaderboard;
---player with no score
+--player with no score Qn 4
 INSERT INTO leaderboard(username,game,level)values
 ('Raj','cricket',34)
 DELETE FROM leaderboard where player_id = 8;
