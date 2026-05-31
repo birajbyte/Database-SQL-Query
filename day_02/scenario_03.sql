@@ -32,5 +32,3 @@ where student_name like '%Sharma%';
 SELECT student_name,district,enrolled_year FROM students
 where enrolled_year between 2020 and 2023
 and district != 'Kathmandu';
-
-
